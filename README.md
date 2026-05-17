@@ -1,6 +1,6 @@
 # OPEN_ENDED_LAB-07
 
-# NexaStudio 🚀
+# NexaStudio
 
 A modern digital agency website built with **Flask** and vanilla HTML/CSS. NexaStudio showcases services, a project gallery, team information, and includes a full contact and authentication flow.
 
